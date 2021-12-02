@@ -1,7 +1,7 @@
 Welcome to the wanradio project requirements.
 
-[[Hardware requirements]]
+[[1 Hardware requirements]]
 
-Software Requirements
+[[2 Software Requirements]]
 
 
